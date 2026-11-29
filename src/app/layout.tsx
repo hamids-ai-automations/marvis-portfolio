@@ -4,6 +4,7 @@ import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { SiteFooter } from "@/components/site/site-footer";
 import { SiteHeader } from "@/components/site/site-header";
 import { ThemeProvider } from "@/components/site/theme-provider";
+import { GoogleAdsTracking } from "@/components/site/google-ads-tracking";
 import { JsonLd } from "@/components/site/json-ld";
 import { defaultMetadata } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -98,6 +99,7 @@ export default function RootLayout({
         </ThemeProvider>
         <JsonLd data={personSchema} />
         <JsonLd data={websiteSchema} />
+        <GoogleAdsTracking />
       </body>
     </html>
   );
